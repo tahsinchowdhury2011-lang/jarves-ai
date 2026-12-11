@@ -1,0 +1,18 @@
+{
+  "name": "JARVES AI — Personal AI Assistant",
+  "short_name": "JARVES AI",
+  "description": "Futuristic Personal AI Assistant & Smart Study Planner PWA",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
